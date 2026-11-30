@@ -4,6 +4,7 @@
 
 一个给 AI Agent 用的**半自动应试复习工作流**技能（Skill）。不是押题机，也不是"万能学习助手"——它管的是一件事：**你手里有课件、讲义、教材、作业、题库、往年题，但离考试没几天了，怎么把它们压成能直接背、直接做、直接查错的东西。**
 
+- 仓库地址：<https://github.com/Mushen-alt/nuwa-mends-the-sky-skill>
 - 支持环境：DeepSeek Harness（DSH）、Codex 等能读取 `SKILL.md` 的 Agent
 - 许可证：MIT
 - 版本：V0.1
@@ -100,7 +101,7 @@
 Windows：
 
 ```powershell
-git clone <本仓库地址>
+git clone https://github.com/Mushen-alt/nuwa-mends-the-sky-skill.git
 cd nuwa-mends-the-sky-skill
 powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1              # 装到 DSH
 powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Codex       # 同时装到 Codex
@@ -109,7 +110,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Codex       # �
 macOS / Linux：
 
 ```bash
-git clone <本仓库地址>
+git clone https://github.com/Mushen-alt/nuwa-mends-the-sky-skill.git
 cd nuwa-mends-the-sky-skill
 sh ./scripts/install.sh                 # 装到 ~/.agents/skills
 sh ./scripts/install.sh ~/.codex/skills # 装到指定目录
