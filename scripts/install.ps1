@@ -36,4 +36,4 @@ function Install-Skill([string]$base) {
 Install-Skill $Target
 if ($Codex) { Install-Skill (Join-Path $env:USERPROFILE '.codex\skills') }
 
-Write-Host "重启 Agent 或新开会话后生效。验证: 使用 \$nuwa-mends-the-sky 帮我准备期末复习" -ForegroundColor Cyan
+Write-Host '重启 Agent 或新开会话后生效。验证: 使用 $nuwa-mends-the-sky 帮我准备期末复习' -ForegroundColor Cyan
